@@ -1,0 +1,2018 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrintFlex BG - DTF Tekstil Baskı | Tişört, Sweatshirt Baskı Sofya & Plovdiv</title>
+    <meta name="description" content="Profesyonel DTF baskı hizmetleri Bulgaristan'da. Tişört, sweatshirt, kanvas çanta baskı. 24 saat teslimat, minimum 1 adet. Sofya ve Plovdiv'de DTF baskı.">
+    <meta name="keywords" content="DTF baskı, tekstil baskı, tişört baskı, sweatshirt baskı, Bulgaristan, Sofya, Plovdiv, transfer baskı">
+    <meta name="author" content="PrintFlex BG">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://printflex.bg/">
+    <meta property="og:title" content="PrintFlex BG - Profesyonel DTF Tekstil Baskı">
+    <meta property="og:description" content="Bulgaristan'da DTF baskı uzmanı. 24 saat teslimat, minimum 1 adet.">
+    <meta property="og:image" content="https://printflex.bg/images/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://printflex.bg/">
+    <meta property="twitter:title" content="PrintFlex BG - DTF Tekstil Baskı">
+    <meta property="twitter:description" content="Kaliteli ve hızlı DTF baskı hizmetleri Sofya & Plovdiv">
+    <meta property="twitter:image" content="https://printflex.bg/images/og-image.jpg">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://printflex.bg/">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "PrintFlex BG",
+        "image": "https://printflex.bg/images/logo.png",
+        "description": "Profesyonel DTF tekstil baskı hizmetleri Bulgaristan'da",
+        "url": "https://printflex.bg",
+        "telephone": "+359-888-123-456",
+        "email": "info@printflex.bg",
+        "address": [{
+            "@type": "PostalAddress",
+            "streetAddress": "Bulgaria Blvd 100",
+            "addressLocality": "Sofia",
+            "addressCountry": "BG"
+        },{
+            "@type": "PostalAddress", 
+            "streetAddress": "Tsar Simeon Str 50",
+            "addressLocality": "Plovdiv",
+            "addressCountry": "BG"
+        }],
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "42.6977",
+            "longitude": "23.3219"
+        },
+        "openingHours": ["Mo-Fr 09:00-18:00", "Sa 10:00-14:00"],
+        "priceRange": "€€",
+        "paymentAccepted": ["Cash", "Credit Card", "Bank Transfer", "PayPal"],
+        "currenciesAccepted": "EUR, BGN",
+        "areaServed": "BG",
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "DTF Baskı Hizmetleri",
+            "itemListElement": [
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tişört Baskı"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Sweatshirt Baskı"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "DTF Transfer"}}
+            ]
+        }
+    }
+    </script>
+    
+    <style>
+        :root {
+            --primary: #FF6B35;
+            --secondary: #004E89;
+            --accent: #1A659E;
+            --dark: #1A1A2E;
+            --light: #F7F7F7;
+            --white: #FFFFFF;
+            --gradient: linear-gradient(135deg, #FF6B35 0%, #F7931E 100%);
+            --success: #4CAF50;
+            --warning: #FFC107;
+            --error: #F44336;
+        }
+
+        [data-theme="dark"] {
+            --dark: #F7F7F7;
+            --light: #1A1A2E;
+            --white: #2D2D44;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background: var(--light);
+            overflow-x: hidden;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        [data-theme="dark"] nav {
+            background: rgba(26, 26, 46, 0.95);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--gradient);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            -webkit-text-fill-color: white;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .lang-switcher {
+            background: var(--light);
+            border: 2px solid var(--primary);
+            color: var(--primary);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .lang-switcher:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .theme-toggle {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 0.5rem;
+            border-radius: 50%;
+            transition: background 0.3s;
+        }
+
+        .theme-toggle:hover {
+            background: var(--light);
+        }
+
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            gap: 4px;
+            cursor: pointer;
+        }
+
+        .mobile-menu span {
+            width: 25px;
+            height: 3px;
+            background: var(--dark);
+            transition: 0.3s;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 80px;
+            min-height: 90vh;
+            background: linear-gradient(135deg, var(--dark) 0%, #16213E 100%);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 800px;
+            height: 800px;
+            background: var(--gradient);
+            border-radius: 50%;
+            opacity: 0.1;
+            animation: float 20s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            50% { transform: translate(-30px, -30px) rotate(180deg); }
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            color: var(--white);
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            animation: slideInLeft 1s ease;
+        }
+
+        .hero-content h1 span {
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-content p {
+            font-size: 1.25rem;
+            color: rgba(255,255,255,0.8);
+            margin-bottom: 2rem;
+            animation: slideInLeft 1s ease 0.2s both;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            animation: slideInLeft 1s ease 0.4s both;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: var(--gradient);
+            color: white;
+            box-shadow: 0 10px 30px rgba(255, 107, 53, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(255, 107, 53, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--dark);
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+            animation: slideInLeft 1s ease 0.6s both;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 1.5rem;
+            background: rgba(255,255,255,0.05);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            display: block;
+        }
+
+        .stat-label {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.9rem;
+        }
+
+        .hero-image {
+            position: relative;
+            animation: slideInRight 1s ease;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.3);
+            transform: perspective(1000px) rotateY(-10deg);
+            transition: transform 0.5s;
+        }
+
+        .hero-image:hover img {
+            transform: perspective(1000px) rotateY(0deg);
+        }
+
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        /* Features Section */
+        .features {
+            padding: 5rem 2rem;
+            background: var(--light);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--dark);
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            color: #666;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        [data-theme="dark"] .section-header p {
+            color: #aaa;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient);
+            transform: scaleX(0);
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        }
+
+        .feature-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+
+        .feature-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+
+        .feature-card p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        [data-theme="dark"] .feature-card p {
+            color: #aaa;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 5rem 2rem;
+            background: var(--white);
+        }
+
+        [data-theme="dark"] .services {
+            background: #252540;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--light);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        [data-theme="dark"] .service-card {
+            background: #1A1A2E;
+        }
+
+        .service-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+        }
+
+        .service-image {
+            height: 250px;
+            background: var(--gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-image::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="2"/></svg>');
+            background-size: 50px 50px;
+            opacity: 0.3;
+        }
+
+        .service-content {
+            padding: 2rem;
+        }
+
+        .service-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+
+        .service-content p {
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+
+        [data-theme="dark"] .service-content p {
+            color: #aaa;
+        }
+
+        .service-price {
+            font-size: 1.25rem;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .service-btn {
+            margin-top: 1rem;
+            width: 100%;
+            padding: 0.8rem;
+            background: var(--gradient);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .service-btn:hover {
+            transform: scale(1.05);
+        }
+
+        /* Process Section */
+        .process {
+            padding: 5rem 2rem;
+            background: var(--dark);
+            color: white;
+        }
+
+        .process .section-header h2,
+        .process .section-header p {
+            color: white;
+        }
+
+        .process-steps {
+            display: flex;
+            justify-content: space-between;
+            gap: 2rem;
+            margin-top: 4rem;
+            position: relative;
+        }
+
+        .process-steps::before {
+            content: '';
+            position: absolute;
+            top: 50px;
+            left: 10%;
+            right: 10%;
+            height: 3px;
+            background: var(--gradient);
+            z-index: 0;
+        }
+
+        .step {
+            flex: 1;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .step-number {
+            width: 100px;
+            height: 100px;
+            background: var(--gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: 800;
+            margin: 0 auto 1.5rem;
+            border: 5px solid var(--dark);
+        }
+
+        .step h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .step p {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.95rem;
+        }
+
+        /* Calculator Section */
+        .calculator {
+            padding: 5rem 2rem;
+            background: var(--light);
+        }
+
+        .calculator-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        }
+
+        [data-theme="dark"] .calculator-container {
+            background: #252540;
+        }
+
+        .calc-form {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .form-group label {
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .form-group select,
+        .form-group input {
+            padding: 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+            background: var(--white);
+            color: var(--dark);
+        }
+
+        [data-theme="dark"] .form-group select,
+        [data-theme="dark"] .form-group input {
+            background: #1A1A2E;
+            border-color: #444;
+            color: var(--dark);
+        }
+
+        .form-group select:focus,
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .calc-result {
+            margin-top: 2rem;
+            padding: 2rem;
+            background: var(--gradient);
+            border-radius: 20px;
+            color: white;
+            text-align: center;
+            display: none;
+        }
+
+        .calc-result.active {
+            display: block;
+            animation: fadeIn 0.5s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .price-display {
+            font-size: 3rem;
+            font-weight: 800;
+            margin: 1rem 0;
+        }
+
+        /* Payment Section */
+        .payment-section {
+            padding: 5rem 2rem;
+            background: var(--white);
+        }
+
+        [data-theme="dark"] .payment-section {
+            background: #252540;
+        }
+
+        .payment-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--light);
+            padding: 3rem;
+            border-radius: 30px;
+        }
+
+        [data-theme="dark"] .payment-container {
+            background: #1A1A2E;
+        }
+
+        .payment-methods {
+            display: grid;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .payment-method {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.5rem;
+            background: var(--white);
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        [data-theme="dark"] .payment-method {
+            background: #252540;
+            border-color: #444;
+        }
+
+        .payment-method:hover {
+            border-color: var(--primary);
+        }
+
+        .payment-method.selected {
+            border-color: var(--primary);
+            background: rgba(255, 107, 53, 0.1);
+        }
+
+        .payment-icon {
+            font-size: 2rem;
+        }
+
+        .payment-info h4 {
+            color: var(--dark);
+            margin-bottom: 0.3rem;
+        }
+
+        .payment-info p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        [data-theme="dark"] .payment-info p {
+            color: #aaa;
+        }
+
+        /* FAQ Section */
+        .faq {
+            padding: 5rem 2rem;
+            background: var(--light);
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--white);
+            margin-bottom: 1rem;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        [data-theme="dark"] .faq-item {
+            background: #252540;
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--dark);
+            transition: background 0.3s;
+        }
+
+        .faq-question:hover {
+            background: rgba(255, 107, 53, 0.05);
+        }
+
+        .faq-icon {
+            font-size: 1.5rem;
+            transition: transform 0.3s;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            padding: 0 1.5rem;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding-bottom: 1.5rem;
+        }
+
+        .faq-answer p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        [data-theme="dark"] .faq-answer p {
+            color: #aaa;
+        }
+
+        /* Portfolio Section */
+        .portfolio {
+            padding: 5rem 2rem;
+            background: var(--white);
+        }
+
+        [data-theme="dark"] .portfolio {
+            background: #1A1A2E;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .portfolio-item {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            height: 350px;
+            background: var(--light);
+            cursor: pointer;
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .portfolio-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            padding: 2rem;
+            color: white;
+            transform: translateY(100%);
+            transition: transform 0.3s;
+        }
+
+        .portfolio-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .portfolio-item:hover .portfolio-overlay {
+            transform: translateY(0);
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 5rem 2rem;
+            background: var(--light);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+            position: relative;
+        }
+
+        [data-theme="dark"] .testimonial-card {
+            background: #252540;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 6rem;
+            color: var(--primary);
+            opacity: 0.2;
+            font-family: serif;
+        }
+
+        .testimonial-text {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        [data-theme="dark"] .testimonial-text {
+            color: #aaa;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            background: var(--gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+        }
+
+        .author-info h4 {
+            color: var(--dark);
+            margin-bottom: 0.2rem;
+        }
+
+        .author-info p {
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .rating {
+            color: #FFC107;
+            margin-top: 0.5rem;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 5rem 2rem;
+            background: var(--white);
+        }
+
+        [data-theme="dark"] .contact {
+            background: #252540;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-info h3 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--dark);
+        }
+
+        .contact-details {
+            margin-top: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: var(--light);
+            border-radius: 15px;
+            transition: all 0.3s;
+        }
+
+        [data-theme="dark"] .contact-item {
+            background: #1A1A2E;
+        }
+
+        .contact-item:hover {
+            background: var(--gradient);
+            color: white;
+            transform: translateX(10px);
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--gradient);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+        }
+
+        .contact-item:hover .contact-icon {
+            background: white;
+            color: var(--primary);
+        }
+
+        .contact-form {
+            background: var(--light);
+            padding: 3rem;
+            border-radius: 30px;
+        }
+
+        [data-theme="dark"] .contact-form {
+            background: #1A1A2E;
+        }
+
+        .contact-form h3 {
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            color: var(--dark);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .contact-form input,
+        .contact-form textarea,
+        .contact-form select {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+            font-family: inherit;
+            transition: border-color 0.3s;
+            background: var(--white);
+            color: var(--dark);
+        }
+
+        [data-theme="dark"] .contact-form input,
+        [data-theme="dark"] .contact-form textarea,
+        [data-theme="dark"] .contact-form select {
+            background: #252540;
+            border-color: #444;
+            color: var(--dark);
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus,
+        .contact-form select:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .file-upload {
+            position: relative;
+            display: inline-block;
+            width: 100%;
+            margin-bottom: 1rem;
+        }
+
+        .file-upload input[type="file"] {
+            position: absolute;
+            opacity: 0;
+            width: 100%;
+            height: 100%;
+            cursor: pointer;
+        }
+
+        .file-upload-label {
+            display: block;
+            padding: 1rem;
+            border: 2px dashed #e0e0e0;
+            border-radius: 10px;
+            text-align: center;
+            color: #666;
+            transition: all 0.3s;
+        }
+
+        [data-theme="dark"] .file-upload-label {
+            border-color: #444;
+            color: #aaa;
+        }
+
+        .file-upload:hover .file-upload-label {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 1.2rem;
+            background: var(--gradient);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255, 107, 53, 0.4);
+        }
+
+        /* WhatsApp Float Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            text-decoration: none;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+            z-index: 999;
+            transition: all 0.3s;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.2);
+            box-shadow: 0 15px 40px rgba(37, 211, 102, 0.6);
+        }
+
+        .whatsapp-tooltip {
+            position: absolute;
+            right: 70px;
+            background: #333;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            white-space: nowrap;
+            opacity: 0;
+            transition: opacity 0.3s;
+            pointer-events: none;
+        }
+
+        .whatsapp-float:hover .whatsapp-tooltip {
+            opacity: 1;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 4rem 2rem 2rem;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+        }
+
+        .footer-section h4 {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            line-height: 2;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--primary);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--gradient);
+            transform: translateY(-5px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-image {
+                display: none;
+            }
+
+            .hero-stats {
+                justify-content: center;
+            }
+
+            .process-steps {
+                flex-direction: column;
+            }
+
+            .process-steps::before {
+                display: none;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu {
+                display: flex;
+            }
+
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                font-size: 1.5rem;
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .section-header h2 {
+                font-size: 1.8rem;
+            }
+
+            .services-grid,
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .calculator-container,
+            .payment-container,
+            .contact-form {
+                padding: 1.5rem;
+            }
+        }
+
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Loading Spinner */
+        .spinner {
+            display: none;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,0.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 1s ease-in-out infinite;
+            margin-left: 10px;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .submit-btn.loading .spinner {
+            display: inline-block;
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            background: var(--success);
+            color: white;
+            padding: 1rem;
+            border-radius: 10px;
+            margin-top: 1rem;
+            text-align: center;
+        }
+
+        .success-message.show {
+            display: block;
+            animation: fadeIn 0.5s;
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 20px;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            animation: modalSlide 0.3s;
+        }
+
+        @keyframes modalSlide {
+            from { transform: translateY(-50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 2rem;
+            color: white;
+            cursor: pointer;
+        }
+
+        .payment-form {
+            margin-top: 2rem;
+            text-align: left;
+        }
+
+        .payment-form input {
+            width: 100%;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+        }
+
+        .card-element {
+            padding: 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">PF</div>
+                PrintFlex BG
+            </a>
+            <ul class="nav-links">
+                <li><a href="#services">Hizmetler</a></li>
+                <li><a href="#calculator">Fiyat Hesaplayıcı</a></li>
+                <li><a href="#portfolio">Portföy</a></li>
+                <li><a href="#faq">SSS</a></li>
+                <li><a href="#contact">İletişim</a></li>
+                <li><button class="lang-switcher" onclick="toggleLanguage()">🇧🇬 BG</button></li>
+                <li><button class="theme-toggle" onclick="toggleTheme()">🌙</button></li>
+            </ul>
+            <div class="mobile-menu" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Profesyonel <span>DTF Tekstil Baskı</span></h1>
+                <p>Bulgaristan'da yüksek kaliteli DTF baskı hizmetleri. Tişört, sweatshirt ve promosyonel ürünlerde canlı renkler, 24 saat teslimat, minimum 1 adet sipariş.</p>
+                <div class="hero-buttons">
+                    <a href="#calculator" class="btn btn-primary">
+                        Fiyat Hesapla →
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        Sipariş Ver
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">24s</span>
+                        <span class="stat-label">Hızlı Teslimat</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">1+</span>
+                        <span class="stat-label">Minimum Adet</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Mutlu Müşteri</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&h=700&fit=crop" alt="DTF Baskı Tişört">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Neden DTF Baskı?</h2>
+                <p>Direct to Film teknolojisi her türlü kumaşta eşsiz kalite, dayanıklılık ve esneklik sunar</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Canlı Renkler</h3>
+                    <p>DTF baskı, yıkamalara rağmen solmayan canlı renkler ve yüksek detay sunar.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🧵</div>
+                    <h3>Tüm Kumaşlar</h3>
+                    <p>Pamuk, polyester, karışım kumaşlar ve hatta baskısı zor dokular üzerinde mükemmel sonuç.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">💪</div>
+                    <h3>Elastiklik</h3>
+                    <p>Baskı kumaşla birlikte esner, spor kıyafetler ve dar giysiler için ideal.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Hızlı Üretim</h3>
+                    <p>Kumaş ön hazırlığı gerekmez. Doğrudan baskı ve hemen pres için hazır.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">💰</div>
+                    <h3>Ekonomik</h3>
+                    <p>1 adet bile sipariş edilebilir. Serigrafideki gibi minimum miktar yoktur.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🌿</div>
+                    <h3>Eko Dostu</h3>
+                    <p>Su bazlı mürekkepler, cilt ve çevre için güvenli, zararlı kimyasal içermez.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Hizmetlerimiz</h2>
+                <p>İşletmeniz veya kişisel ihtiyaçlarınız için tam kapsamlı DTF baskı hizmetleri</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-image">👕</div>
+                    <div class="service-content">
+                        <h3>Tişört ve Bluzlar</h3>
+                        <p>Kendi tasarımınız, logonuz veya fotoğrafınızla kişiselleştirilmiş tişörtler. Kurumsal etkinlikler, ekipler veya hediyeler için ideal.</p>
+                        <div class="service-price">€6'dan başlayan</div>
+                        <button class="service-btn" onclick="openPaymentModal('Tişört Baskı', 6)">Hemen Sipariş Ver</button>
+                    </div>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-image">🧥</div>
+                    <div class="service-content">
+                        <h3>Sweatshirt ve Hoodie</h3>
+                        <p>Sıcak ve rahat sweatshirtler, soğuk yıkamaya ve yoğun kullanıma dayanıklı kaliteli baskı.</p>
+                        <div class="service-price">€13'dan başlayan</div>
+                        <button class="service-btn" onclick="openPaymentModal('Sweatshirt Baskı', 13)">Hemen Sipariş Ver</button>
+                    </div>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-image">🎒</div>
+                    <div class="service-content">
+                        <h3>Çanta ve Aksesuarlar</h3>
+                        <p>Pamuklu çantalar, sırt çantaları ve diğer tekstil aksesuarları markanız veya sanat tasarımınızla.</p>
+                        <div class="service-price">€8'dan başlayan</div>
+                        <button class="service-btn" onclick="openPaymentModal('Çanta Baskı', 8)">Hemen Sipariş Ver</button>
+                    </div>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-image">🏢</div>
+                    <div class="service-content">
+                        <h3>Kurumsal Siparişler</h3>
+                        <p>Şirket üniformaları, promosyonel ürünler ve logonuzla reklam tekstilleri.</p>
+                        <div class="service-price">Teklif üzerine</div>
+                        <button class="service-btn" onclick="location.href='#contact'">Teklif Al</button>
+                    </div>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-image">🏃</div>
+                    <div class="service-content">
+                        <h3>Spor Ekipmanları</h3>
+                        <p>Hareketi kısıtlamayan elastik baskılar spor tişörtleri ve ekipmanları için.</p>
+                        <div class="service-price">€9'dan başlayan</div>
+                        <button class="service-btn" onclick="openPaymentModal('Spor Ekipmanı Baskı', 9)">Hemen Sipariş Ver</button>
+                    </div>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-image">🎨</div>
+                    <div class="service-content">
+                        <h3>DTF Transferler</h3>
+                        <p>Pres için hazır DTF transferler. Siz seçtiğiniz tekstile kendiniz basın.</p>
+                        <div class="service-price">€3'dan başlayan</div>
+                        <button class="service-btn" onclick="openPaymentModal('DTF Transfer', 3)">Hemen Sipariş Ver</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Nasıl Çalışıyoruz</h2>
+                <p>Siparişten hazır ürüne kadar basit ve hızlı süreç</p>
+            </div>
+            <div class="process-steps fade-in">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Tasarım Gönderin</h3>
+                    <p>Görselinizi yükleyin veya bizden tasarım talep edin</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Ürün Seçin</h3>
+                    <p>Model, renk ve tekstil bedenini seçin</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Biz Basıyoruz</h3>
+                    <p>Kaliteli mürekkeplerle profesyonel DTF baskı</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Hızlı Teslimat</h3>
+                    <p>Sofya/Plovdiv'de 24 saatte hazır ürün veya kurye</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section class="calculator" id="calculator">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Fiyat Hesaplayıcı</h2>
+                <p>Siparişinizin yaklaşık fiyatını hesaplayın</p>
+            </div>
+            <div class="calculator-container fade-in">
+                <form class="calc-form" onsubmit="calculatePrice(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="product">Ürün Türü</label>
+                            <select id="product" required>
+                                <option value="6">Tişört (€6)</option>
+                                <option value="13">Sweatshirt (€13)</option>
+                                <option value="8">Çanta (€8)</option>
+                                <option value="0">Sadece Transfer (€0)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="quantity">Adet</label>
+                            <input type="number" id="quantity" min="1" value="1" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="size">Baskı Boyutu</label>
+                            <select id="size" required>
+                                <option value="2">Küçük (10x10cm) - €2</option>
+                                <option value="4" selected>Orta (A5) - €4</option>
+                                <option value="6">Büyük (A4) - €6</option>
+                                <option value="9">XL (A3) - €9</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="colors">Tasarım Renkleri</label>
+                            <select id="colors">
+                                <option value="1">1-2 renk</option>
+                                <option value="1.2">3-5 renk (+20%)</option>
+                                <option value="1.4">Tam renkli (+40%)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="urgent">Teslimat Süresi</label>
+                            <select id="urgent">
+                                <option value="1">Standart (3-5 gün)</option>
+                                <option value="1.3">Hızlı (1-2 gün) (+30%)</option>
+                                <option value="1.5">Express (24 saat) (+50%)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="shipping">Kargo</label>
+                            <select id="shipping">
+                                <option value="0">Teslim Alma (€0)</option>
+                                <option value="2.5">Sofya/Plovdiv İçi (€2.5)</option>
+                                <option value="4">Bulgaristan Geneli (€4)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; border: none; cursor: pointer;">
+                        Fiyat Hesapla
+                    </button>
+                </form>
+                <div class="calc-result" id="calcResult">
+                    <p>Siparişinizin yaklaşık fiyatı:</p>
+                    <div class="price-display" id="totalPrice">€0</div>
+                    <p style="font-size: 0.9rem; opacity: 0.9;">* Fiyat yaklaşıktır. Kesin teklif için bizimle iletişime geçin.</p>
+                    <button class="btn btn-secondary" style="margin-top: 1rem;" onclick="openPaymentModal('Hesaplanan Sipariş', 0)">
+                        Ödeme Yap
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Section -->
+    <section class="payment-section" id="payment">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Güvenli Ödeme</h2>
+                <p>Seçtiğiniz yöntemle kolay ve güvenli ödeme</p>
+            </div>
+            <div class="payment-container fade-in">
+                <div class="payment-methods">
+                    <div class="payment-method" onclick="selectPayment(this, 'card')">
+                        <div class="payment-icon">💳</div>
+                        <div class="payment-info">
+                            <h4>Kredi/Banka Kartı</h4>
+                            <p>Visa, MasterCard, American Express</p>
+                        </div>
+                    </div>
+                    <div class="payment-method" onclick="selectPayment(this, 'paypal')">
+                        <div class="payment-icon">🅿️</div>
+                        <div class="payment-info">
+                            <h4>PayPal</h4>
+                            <p>Güvenli online ödeme</p>
+                        </div>
+                    </div>
+                    <div class="payment-method" onclick="selectPayment(this, 'bank')">
+                        <div class="payment-icon">🏦</div>
+                        <div class="payment-info">
+                            <h4>Banka Havalesi</h4>
+                            <p>IBAN ile doğrudan transfer</p>
+                        </div>
+                    </div>
+                    <div class="payment-method" onclick="selectPayment(this, 'cash')">
+                        <div class="payment-icon">💵</div>
+                        <div class="payment-info">
+                            <h4>Kapıda Ödeme</h4>
+                            <p>Nakit veya POS cihazı</p>
+                        </div>
+                    </div>
+                </div>
+                <p style="text-align: center; color: #666; font-size: 0.9rem;">
+                    🔒 Tüm ödemeler 256-bit SSL şifreleme ile korunmaktadır
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Sıkça Sorulan Sorular</h2>
+                <p>Merak ettiğiniz soruların cevapları burada</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item fade-in">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>DTF baskı nedir ve serigrafiden farkı nedir?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>DTF (Direct to Film), önce özel bir PET filme baskı yapıp sonra ısı transferi ile kumaşa aktaran modern bir dijital baskı teknolojisidir. Serigrafiden farkı: minimum sipariş yok (1 adet bile), daha canlı renkler, tüm kumaş türlerinde çalışması ve küçük serilerde daha ekonomik olmasıdır.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Ne kadar sürede teslim ediyorsunuz?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Standart teslimat 3-5 iş günüdür. Hızlı teslimat seçeneğiyle 1-2 gün, Express seçeneğiyle Sofya ve Plovdiv'de 24 saat içinde teslimat yapıyoruz. Diğer Bulgaristan şehirleri için kurye süresi eklenir.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Hangi dosya formatlarını kabul ediyorsunuz?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>En iyi sonuç için vektör formatları (AI, EPS, PDF) veya yüksek çözünürlüklü PNG/JPEG (300 DPI, şeffaf arka plan) tercih edilir. Minimum 2000px genişlik önerilir. Tasarım desteğimiz de mevcuttur.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Baskılar ne kadar dayanıklı?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>DTF baskılar 50+ yıkamaya dayanıklıdır. Renkler solmaz, çatlamaz ve kumaşla birlikte esner. Ütüleme yaparken baskı yüzeyine bez koymanızı öneririz.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>iade ve değişim politikası nedir?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Kişiselleştirilmiş ürünlerde iade kabul edilmez. Ancak üretim hatası varsa ücretsiz değişim yapıyoruz. Siparişten önce dijital onay örneği gönderiyoruz, onayladıktan sonra üretime başlıyoruz.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Kurumsal siparişlerde indirim var mı?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Evet! 25+ adet %5, 50+ adet %10, 100+ adet %15 indirim uygulanır. Düzenli kurumsal müşterilerimize özel sözleşme ve fiyatlandırma sunuyoruz.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Portföyümüz</h2>
+                <p>Gerçek müşteri projelerinden örnekler</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400&h=400&fit=crop" alt="Tişört baskı">
+                    <div class="portfolio-overlay">
+                        <h4>Şirket Tişörtleri</h4>
+                        <p>IT şirketi için 50 adet sipariş</p>
+                    </div>
+                </div>
+                <div class="portfolio-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=400&fit=crop" alt="Sweatshirt baskı">
+                    <div class="portfolio-overlay">
+                        <h4>Spor Kulübü</h4>
+                        <p>Futbol takımı ekipmanı</p>
+                    </div>
+                </div>
+                <div class="portfolio-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1598532163257-ae3c6b2524b6?w=400&h=400&fit=crop" alt="Çanta baskı">
+                    <div class="portfolio-overlay">
+                        <h4>Eko Çantalar</h4>
+                        <p>Kafe için reklam materyalleri</p>
+                    </div>
+                </div>
+                <div class="portfolio-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?w=400&h=400&fit=crop" alt="Özel baskı">
+                    <div class="portfolio-overlay">
+                        <h4>Grup Merch</h4>
+                        <p>Konser için limitli seri</p>
+                    </div>
+                </div>
+                <div class="portfolio-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=400&h=400&fit=crop" alt="İş kıyafeti">
+                    <div class="portfolio-overlay">
+                        <h4>İş Kıyafetleri</h4>
+                        <p>İnşaat firması üniformaları</p>
+                    </div>
+                </div>
+                <div class="portfolio-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=400&fit=crop" alt="Etkinlik ürünleri">
+                    <div class="portfolio-overlay">
+                        <h4>Festival Merch</h4>
+                        <p>Müzik festivali hatıraları</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Müşteriler Ne Diyor?</h2>
+                <p>Hizmetlerimizi kullanan gerçek müşterilerden yorumlar</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-in">
+                    <p class="testimonial-text">"Kaliteden çok memnunuz! Ekibimiz için 30 tişört sipariş ettik ve renkler canlı, baskı çok dayanıklı. Teslimat etkinliğimiz için tam zamanında yapıldı."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MG</div>
+                        <div class="author-info">
+                            <h4>Maria Georgieva</h4>
+                            <p>Pazarlama Müdürü, TechStart Sofya</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-in">
+                    <p class="testimonial-text">"Plovdiv'deki en iyi DTF baskı! Birkaç yer denedik ama buradaki kalite eşsiz. Fiyatlar adil, tutum profesyonel. Artık düzenli müşteriyiz."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">IP</div>
+                        <div class="author-info">
+                            <h4>Ivan Petrov</h4>
+                            <p>Sahip, CrossFit Plovdiv</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-in">
+                    <p class="testimonial-text">"Sadece 2 adet hediye için sipariş verdim ve büyük siparişlerle aynı ilgiyi aldım. Hızlı, kaliteli ve uygun fiyatlı. Herkese tavsiye ederim!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AS</div>
+                        <div class="author-info">
+                            <h4>Anna Stoyanova</h4>
+                            <p>Bireysel Müşteri</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-info fade-in">
+                <h3>Bizimle İletişime Geçin</h3>
+                <p>Sorularınızı yanıtlamaya ve projelerinizi hayata geçirmeye hazırız. Bize yazın veya ziyaret edin!</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <strong>Sofya</strong><br>
+                            Bulgaristan Bulvarı 100 (örnek)
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <strong>Plovdiv</strong><br>
+                            Çar Simeon Caddesi 50 (örnek)
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <strong>Telefon</strong><br>
+                            +359 888 123 456
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <strong>Email</strong><br>
+                            info@printflex.bg
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕐</div>
+                        <div>
+                            <strong>Çalışma Saatleri</strong><br>
+                            Pzt-Cum: 9:00 - 18:00<br>
+                            Cmt: 10:00 - 14:00
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" title="Facebook">f</a>
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="LinkedIn">in</a>
+                </div>
+            </div>
+
+            <div class="contact-form fade-in">
